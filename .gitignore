@@ -1,0 +1,12 @@
+venv/
+data/raw/
+data/processed/
+data/synthetic/
+models/
+__pycache__/
+*.pyc
+.DS_Store
+*.csv
+*.zip
+*.pkl
+.ipynb_checkpoints/
